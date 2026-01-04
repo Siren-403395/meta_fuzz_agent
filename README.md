@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # MetaFuzz-LM: 基于大语言模型的自适应 Meta-Fuzzing 优化系统
 
 ## 项目简介
@@ -110,3 +111,6 @@ python test_performance.py --target examples/sample_target.c --full
 - G²FUZZ (USENIX 2025): LLM驱动的语法引导输入生成
 - AutoCodeRover: 自动化软件改进框架设计参考
 
+=======
+# meta_fuzz_agent
+>>>>>>> 8edebfe36be6a9f55c6547c177a2687fc4d7bdda
