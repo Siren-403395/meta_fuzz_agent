@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# 工作目录
+workspace/
+output/
+*.diff
+*.patch
+
+# 环境变量
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 日志
+*.log
+
+# 策略知识库（如果包含敏感数据）
+strategy/knowledge_base.json
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
